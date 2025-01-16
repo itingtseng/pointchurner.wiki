@@ -94,6 +94,16 @@ As a logged-in user, I want to add new categories to my spending profile. When I
 
 ---
 
+### **Edit Notes in Spending**
+
+As a logged-in user, I want to edit notes in my spending profile. When I'm on the `/spending/edit` page:
+
+* I can view and update the notes for my spending profile. So that I can add context or details to explain or track my spending strategy.
+* I can see the current notes pre-filled in the form for easy updates.
+* Upon submitting the form, I receive a confirmation that my notes were successfully updated.
+
+---
+
 ## **Remove Categories from Spending**
 
 As a logged-in user, I want to remove categories from my spending profile. When I'm on the `/spending/categories` page:
